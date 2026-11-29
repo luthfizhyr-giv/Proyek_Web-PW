@@ -10,13 +10,13 @@ Proyek tugas akhir mata kuliah Pemrograman WEB, D3 Sistem Informasi Kelas C.
 
 | No | Bagian | Nama | Username GitHub | Branch |
 |----|--------|------|-----------------|--------|
-| 1 | Project manager dan analisis proyek | [isi] | [isi] | `analisis` |
-| 2 | UI/UX dan struktur HTML5 | [isi] | [isi] | `frontend-html` |
-| 3 | CSS responsif | [isi] | [isi] | `frontend-css` |
-| 4 | JavaScript client-side | [isi] | [isi] | `frontend-js` |
-| 5 | Desain database dan koneksi | [isi] | [isi] | `database` |
-| 6 | Backend PHP (CRUD) | [isi] | [isi] | `backend-crud` |
-| 7 | Integrasi, pengujian, dan dokumentasi | [isi] | [isi] | `integrasi-docs` |
+| 1 | Project manager dan analisis proyek | Muhammad Luthfi Zuhayr | [isi] | `analisis` |
+| 2 | UI/UX dan struktur HTML5 | Djulian Grosso Nurhalan | [isi] | `frontend-html` |
+| 3 | CSS responsif | Muhammad Dzaky Abdadilah | [isi] | `frontend-css` |
+| 4 | JavaScript client-side | Hafiz Abimanyu | [isi] | `frontend-js` |
+| 5 | Desain database dan koneksi | Raja Ihsan Kamil | [isi] | `database` |
+| 6 | Backend PHP (CRUD) | Deni Setiawan | [isi] | `backend-crud` |
+| 7 | Integrasi, pengujian, dan dokumentasi | Rafi Syafiq Ramadhan| [isi] | `integrasi-docs` |
 
 Rincian tugas dan output tiap bagian ada di [docs/pembagian-tugas.md](docs/pembagian-tugas.md).
 
