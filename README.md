@@ -1,10 +1,10 @@
-# [Nama Aplikasi]
+# BookLap
 
 Proyek tugas akhir mata kuliah Pemrograman WEB, D3 Sistem Informasi Kelas C.
 
 ## Deskripsi
 
-[Isi 2-3 kalimat: masalah yang diselesaikan, siapa penggunanya, dan apa yang bisa dilakukan aplikasi ini.]
+BookLap adalah aplikasi web reservasi lapangan olahraga yang dibuat untuk mengatasi pemesanan lapangan yang selama ini masih dilakukan lewat chat dan sering menyebabkan jadwal bentrok. Pengguna dapat melihat ketersediaan lapangan, memilih tanggal dan jam, lalu memesan secara online, sedangkan admin mengelola data lapangan, jadwal, dan pemesanan. Aplikasi ini dibangun dengan HTML5, CSS, JavaScript, PHP, dan MySQL.
 
 ## Anggota dan Pembagian Tugas
 
